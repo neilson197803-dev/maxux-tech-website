@@ -1,0 +1,7 @@
+# Cloudflare Pages / Netlify 301 Redirects for www.maxux-tech.com
+http://maxux-tech.com/* https://www.maxux-tech.com/:splat 301!
+http://www.maxux-tech.com/* https://www.maxux-tech.com/:splat 301!
+https://maxux-tech.com/* https://www.maxux-tech.com/:splat 301!
+/en_products.htm https://www.maxux-tech.com/ 301!
+/english_gsxw.htm https://www.maxux-tech.com/ 301!
+/english_adapter_cp1225.htm https://www.maxux-tech.com/ 301!
