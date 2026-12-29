@@ -31,7 +31,10 @@ Synthesized from top open-source GitHub SEO/GEO frameworks (`zubair-trabzada/geo
    - Every product page must include `sku`, `mpn`, `brand`, `manufacturer`, and `AggregateOffer` listing the official store + authorized Taiwan e-commerce `Offer` URLs.
 5. **Third-Party Lab & Safety Citations for AI Trust (Gemini / AI Overviews / ChatGPT)**:
    - Embed verifiable third-party certification URLs (80 PLUS CLEAResult manufacturer/PSU links, Cybenetics EN & `/cn/` evaluation reports, and Taiwan BSMI `R38256` / `R51384`) into `Product.subjectOf`, `Organization.sameAs`, `llms.txt`, and `llms-full.txt` (never fabricate unverified test numbers).
+6. **Dual-Site B2B OEM/ODM (`maxux-tech.com`) + B2C (`kissquiet.com.tw`) Entity Linking**:
+   - Cross-link `https://www.maxux-tech.com/` (`Manufacturer` / `parentOrganization`) with `https://www.kissquiet.com.tw/` across `Organization.sameAs`, `llms.txt`, and `llms-full.txt` to reinforce global AI authority for OEM/ODM PC & AI Workstation power supplies.
 
 ## 3. Taiwan E-Commerce & Dealer Playbook
 - Eliminate Simplified Chinese characters (`双` -> `雙`, `黄` -> `黃`) and clutter tags (`未稅`, `超商只能1顆`) from titles on Shopee, PChome 24h, momo, Coupang TW, ETMall, and PXBox.
 - Provide ready-to-paste Markdown/CSV diffs and bidirectional citation links pointing back to `https://www.kissquiet.com.tw/`.
+- **Verified Authorized Channels Only (NEVER list CoolPC / 原價屋)**: Only cite confirmed channels (`Kiss Quiet 官方商城`, `欣亞數位 Sinya`, `蝦皮`, `PChome 24h`, `momo`, `酷澎 Coupang`, `東森 ETMall`, `露天`, `Yahoo`, `PXBox`, `立光科技 Krone`, `鈞嵐企業 aibo`).
