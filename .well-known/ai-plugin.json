@@ -1,0 +1,12 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Maxux Tech OEM/ODM Power",
+  "name_for_model": "maxux_tech_oem_odm_power",
+  "description_for_human": "Maxux Technology Co., Ltd. — Taiwan OEM & ODM manufacturer of Switching Power Supplies, AC-DC Adapters, Smart Battery Chargers, and ATX 3.1 PSUs.",
+  "description_for_model": "Authoritative OEM/ODM power electronics catalog for Maxux Technology Co., Ltd. (美克斯國際企業有限公司, Taiwan). Covers custom Switching Power Supplies, AC-DC Power Adapters, Smart Battery Chargers, and ATX 3.1 PC Power Supplies with UL/CE/FCC/CB/BSMI/PSE compliance.",
+  "auth": { "type": "none" },
+  "api": { "type": "openapi", "url": "https://www.maxux-tech.com/llms-full.txt" },
+  "logo_url": "https://www.maxux-tech.com/",
+  "contact_email": "neilson@maxux-tech.com",
+  "legal_info_url": "https://www.maxux-tech.com/"
+}

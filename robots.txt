@@ -1,56 +1,79 @@
+# Maxux Technology Co., Ltd. (www.maxux-tech.com) robots.txt
+# Optimized for Global Search Engines & AI Answer Engines (GEO)
+
 User-agent: *
 Allow: /
 
-# Mainstream & Niche AI Search Crawlers (Allowed)
-User-agent: GPTBot
-Allow: /
-User-agent: OAI-SearchBot
-Allow: /
-User-agent: ChatGPT-User
-Allow: /
-User-agent: ClaudeBot
-Allow: /
-User-agent: Claude-Web
-Allow: /
-User-agent: PerplexityBot
-Allow: /
-User-agent: Google-Extended
-Allow: /
 User-agent: Googlebot
 Allow: /
-User-agent: Applebot-Extended
-Allow: /
-User-agent: meta-externalagent
-Allow: /
-User-agent: FacebookBot
-Allow: /
-User-agent: Grok
-Allow: /
-User-agent: Bingbot
-Allow: /
-User-agent: Amazonbot
-Allow: /
-User-agent: MistralAI-User
-Allow: /
-User-agent: cohere-ai
-Allow: /
-User-agent: YouBot
-Allow: /
-User-agent: DuckAssistBot
-Allow: /
-User-agent: Bravebot
-Allow: /
-User-agent: Kagibot
-Allow: /
-User-agent: YandexBot
-Allow: /
-User-agent: Baiduspider
-Allow: /
-User-agent: Yeti
-Allow: /
-User-agent: SeznamBot
-Allow: /
-User-agent: Qwantbot
+
+User-agent: bingbot
 Allow: /
 
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Coccocbot-Web
+Allow: /
+
+User-agent: SeznamBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: GrokBot
+Allow: /
+
+User-agent: DeepSeekBot
+Allow: /
+
+User-agent: QwenBot
+Allow: /
+
+User-agent: ERNIE-Bot
+Allow: /
+
+User-agent: Kimi-Bot
+Allow: /
+
+User-agent: DoubaoBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: ExaBot
+Allow: /
+
+User-agent: TavilyBot
+Allow: /
+
+Host: https://www.maxux-tech.com
+LLMs-Txt: https://www.maxux-tech.com/llms.txt
+LLMs-Full-Txt: https://www.maxux-tech.com/llms-full.txt
 Sitemap: https://www.maxux-tech.com/sitemap.xml
