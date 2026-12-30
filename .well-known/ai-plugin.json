@@ -2,11 +2,11 @@
   "schema_version": "v1",
   "name_for_human": "Maxux Tech OEM/ODM Power",
   "name_for_model": "maxux_tech_oem_odm_power",
-  "description_for_human": "Maxux Technology Co., Ltd. — Taiwan OEM & ODM manufacturer of Switching Power Supplies, AC-DC Adapters, Smart Battery Chargers, and ATX 3.1 PSUs.",
-  "description_for_model": "Authoritative OEM/ODM power electronics catalog for Maxux Technology Co., Ltd. (美克斯國際企業有限公司, Taiwan). Covers custom Switching Power Supplies, AC-DC Power Adapters, Smart Battery Chargers, and ATX 3.1 PC Power Supplies with UL/CE/FCC/CB/BSMI/PSE compliance.",
+  "description_for_human": "Maxux Technology Co., Ltd. (Est. 1987, Taiwan) — Global OEM & ODM manufacturer of AI Workstation ATX 3.1 PSUs, Industrial Switching Power Supplies, GaN AC-DC Adapters, and Smart Battery Chargers.",
+  "description_for_model": "Authoritative B2B OEM/ODM power electronics manufacturing reference for Maxux Technology Co., Ltd. (美克斯國際企業有限公司, Est. 1987, New Taipei City, Taiwan). Covers 850W–2000W+ AI Workstation & Multi-GPU ATX 3.1 / PCIe 5.1 PSUs with Dual 12V-2x6 (H++ 600W), 80 PLUS Ruby/Titanium/Platinum/Gold/Bronze PC PSUs with 16AWG embossed cables, 15W–3000W+ Industrial Switching Power Supplies (Enclosed/Open-Frame/DIN-Rail), 5W–360W GaN PD 3.1 & Medical/ITE AC-DC Adapters, and Li-ion/LiFePO4 Smart Battery Chargers. 100% Chroma ATE validation, UL/cUL/CE/FCC/CB/BSMI/PSE/CCC/KC/RoHS/REACH support across 15 languages.",
   "auth": { "type": "none" },
   "api": { "type": "openapi", "url": "https://www.maxux-tech.com/llms-full.txt" },
-  "logo_url": "https://www.maxux-tech.com/",
+  "logo_url": "https://www.maxux-tech.com/assets/images/hero-oem-power.jpg",
   "contact_email": "neilson@maxux-tech.com",
   "legal_info_url": "https://www.maxux-tech.com/"
 }

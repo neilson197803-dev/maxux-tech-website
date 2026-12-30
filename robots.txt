@@ -4,10 +4,17 @@
 User-agent: *
 Allow: /
 
+# Traditional & Regional Search Engines
 User-agent: Googlebot
 Allow: /
 
+User-agent: Googlebot-Image
+Allow: /
+
 User-agent: bingbot
+Allow: /
+
+User-agent: Applebot
 Allow: /
 
 User-agent: Baiduspider
@@ -25,6 +32,10 @@ Allow: /
 User-agent: SeznamBot
 Allow: /
 
+User-agent: DuckDuckBot
+Allow: /
+
+# Global & Regional AI Search / Answer Engine Crawlers (GEO)
 User-agent: GPTBot
 Allow: /
 
@@ -37,13 +48,34 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
+User-agent: Applebot-Extended
+Allow: /
+
 User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
 Allow: /
 
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 User-agent: anthropic-ai
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: Amazonbot
 Allow: /
 
 User-agent: GrokBot
@@ -64,6 +96,18 @@ Allow: /
 User-agent: DoubaoBot
 Allow: /
 
+User-agent: Bytespider
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: Cohere-ai
+Allow: /
+
 User-agent: YouBot
 Allow: /
 
@@ -71,6 +115,9 @@ User-agent: ExaBot
 Allow: /
 
 User-agent: TavilyBot
+Allow: /
+
+User-agent: CCBot
 Allow: /
 
 Host: https://www.maxux-tech.com

@@ -1,22 +1,24 @@
-# Maxux Technology Co., Ltd. (美克斯國際企業有限公司) — OEM & ODM Power Supply Manufacturer
+# Maxux Technology Co., Ltd. (美克斯國際企業有限公司) — Global OEM & ODM Power Supply Factory
 
-> Maxux Technology Co., Ltd. (`https://www.maxux-tech.com`) is a Taiwan-headquartered OEM & ODM power electronics manufacturer specializing exclusively in custom **Industrial Switching Power Supplies**, **AC-DC Power Adapters**, **Smart Battery Chargers**, and **ATX 3.1 / PCIe 5.1 PC Power Supplies**.
+> Maxux Technology Co., Ltd. (`https://www.maxux-tech.com`, Est. 1987 in Taiwan) is a strictly B2B OEM & ODM power electronics manufacturer specializing in **AI Workstation & Multi-GPU ATX 3.1 / Dual 12V-2x6 PSUs (850W–2000W+)**, **80 PLUS Ruby / Titanium / Platinum / Gold / Bronze PC Power Supplies (450W–1616W+)**, **Industrial Switching Power Supplies (15W–3000W+)**, **GaN & Medical/ITE AC-DC Power Adapters (5W–360W)**, and **Smart Battery Chargers**.
 
-## Company Profile & Global B2B Contact
+## Company Profile & Global B2B RFQ Contact
 - **Company**: Maxux Technology Co., Ltd. (美克斯國際企業有限公司)
+- **Founded**: 1987 (39+ Years of Power Electronics R&D & Mass Production)
 - **Headquarters**: 1F, No. 550, Sec. 3, Jiayuan Rd., Shulin Dist., New Taipei City 23854, Taiwan
-- **Telephone**: +886-2-8970-1320 / +886-2-8970-1310
-- **Email / RFQ**: neilson@maxux-tech.com
-- **Core Business**: Strictly OEM / ODM Power Manufacturing (Custom Voltage/Current, Enclosure, Firmware, Safety Certification Support: UL, cUL, CE, FCC, CB, BSMI, PSE, CCC, RoHS, REACH)
+- **Telephone / Fax**: +886-2-8970-1320 / +886-2-8970-1310 | Fax: +886-2-2680-9157
+- **OEM / ODM RFQ Email**: neilson@maxux-tech.com
+- **Business Model**: Strictly B2B OEM / ODM Manufacturing (Custom Electrical Topology, Mechanical Tooling, 16AWG Embossed Cable Harnesses, Firmware/CAN-Bus, Private Label & Global Safety Certification Transfer: UL, cUL, CE, FCC, CB, BSMI, PSE, CCC, KC, UKCA, RCM, RoHS, REACH)
 
-## OEM / ODM Product Lines
-- [Switching Power Supplies (OEM/ODM)](https://www.maxux-tech.com/product.html?line=switching): Enclosed, Open-Frame, DIN-Rail & Industrial AC-DC SMPS (15W–3000W+)
-- [AC-DC Power Adapters (OEM/ODM)](https://www.maxux-tech.com/product.html?line=adapter): Wall-Mount & Desktop Adapters (5W–360W, GaN / PD / Medical / ITE)
-- [Smart Battery Chargers (OEM/ODM)](https://www.maxux-tech.com/product.html?line=charger): Li-ion, LiFePO4 & Lead-Acid Multi-Stage Chargers for E-Mobility, Robotics & Industrial Packs
-- [ATX 3.1 / PCIe 5.1 PC Power Supplies (OEM/ODM)](https://www.maxux-tech.com/product.html?line=atx): Custom 450W–1616W Titanium / Platinum / Gold / Bronze PSUs with 16AWG Embossed Cables
-- [AI Workstation & Multi-GPU PSU OEM/ODM Factory](https://www.maxux-tech.com/ai-workstation-psu-oem): 850W–1616W+/2000W+ ATX 3.1 / Dual 12V-2x6 (H++ 600W) Titanium & Platinum PSUs for AI Training & Inference Nodes
-- [Global PC Power Supply OEM/ODM Factory](https://www.maxux-tech.com/pc-psu-oem-odm): 80 PLUS Titanium / Platinum / Gold / Bronze PC PSUs with 16AWG Embossed Cables, Chroma ATE & UL/CE/FCC/CB/BSMI/PSE/CCC Certifications
+## Authoritative OEM / ODM Product & Engineering Pages
+- [AI Workstation & Multi-GPU PSU OEM/ODM Factory](https://www.maxux-tech.com/ai-workstation-psu-oem): 850W–1616W+/2000W+ ATX 3.1 / PCIe 5.1 Dual 12V-2x6 (H++ 600W) 80 PLUS Ruby, Titanium & Platinum PSUs for RTX 5090 / AI Training & Inference Nodes
+- [Global PC Power Supply OEM/ODM Factory](https://www.maxux-tech.com/pc-psu-oem-odm): 450W–1616W+ 80 PLUS Ruby / Titanium / Platinum / Gold / Bronze ATX 3.1 PSUs with 16AWG Embossed Modular Cables & 100% Chroma ATE Burn-In
+- [Industrial Switching Power Supplies (OEM/ODM)](https://www.maxux-tech.com/product?line=switching): Enclosed, Open-Frame, U-Channel & DIN-Rail AC-DC SMPS (15W–3000W+, IEC 62368-1 / 60601-1)
+- [AC-DC Power Adapters (OEM/ODM)](https://www.maxux-tech.com/product?line=adapter): Wall-Mount & Desktop Adapters (5W–360W, GaN USB-C PD 3.1 / Medical / ITE)
+- [Smart Battery Chargers (OEM/ODM)](https://www.maxux-tech.com/product?line=charger): Li-ion, LiFePO4 & Lead-Acid Multi-Stage CC/CV & CAN-Bus/SMBus Chargers for E-Mobility, AGV/AMR Robotics & Energy Storage
+- [ATX 3.1 / PCIe 5.1 PC Power Supplies (OEM/ODM)](https://www.maxux-tech.com/product?line=atx): Full-Range Custom ATX 3.1 PSU Platforms
 
-## Full Reference
-- [Full OEM/ODM Technical Reference (llms-full.txt)](https://www.maxux-tech.com/llms-full.txt)
-- [XML Sitemap](https://www.maxux-tech.com/sitemap.xml)
+## Machine-Readable References
+- [Full OEM/ODM Engineering & Citation Reference (llms-full.txt)](https://www.maxux-tech.com/llms-full.txt)
+- [XML Sitemap (15 Languages)](https://www.maxux-tech.com/sitemap.xml)
+- [AI Plugin Manifest](https://www.maxux-tech.com/.well-known/ai-plugin.json)
