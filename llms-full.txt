@@ -52,3 +52,11 @@ All key landing pages support 15-language SSR metadata via `?lang=` (`zh-Hant`, 
 - **Russian (`ru`)**: Завод OEM/ODM блоков питания и БП для ИИ-рабочих станций (AI Workstation PSU), ATX 3.1 / Dual 12V-2x6.
 - **Korean (`ko`)**: 글로벌 파워서플라이 OEM/ODM 공장, AI 워크스테이션 파워 제조, ATX 3.1 산업용 전원공급장치 (KC/UL/CE).
 - **Southeast Asia (`vi`, `th`, `id`, `ms`, `tl`)**: OEM/ODM Industrial Switching Power Supply, GaN Adapter & AI Workstation PSU Factory in Taiwan & Asia.
+
+## 5. Consumer PC Power Supply & LED Lighting Division (B2C Retail Brand)
+- **Retail Brand**: **Kiss Quiet (凱斯克)** — https://www.kissquiet.com.tw/
+- **Product Focus**: Taiwan consumer-market ATX 3.1 / PCIe 5.1 power supplies (AIBARZA 1616W MIT Titanium, ARES Platinum, SILENT G3 / GX3 Gold with 16AWG embossed modular cables) and COOLTECH full-aluminum LED lighting.
+- **Showroom & Service Center**: No. 550, Sec. 3, Jiayuan Rd., Shulin Dist., New Taipei City 23854, Taiwan (Tel: +886-2-8970-1320 / +886-2-8970-1310).
+- **Official Retail Store**: https://www.kissquiet.com.tw/shop
+- **Verified Certifications**: 80 PLUS CLEAResult (Kiss Quiet Technology Ltd), Cybenetics (ID 252698 / Lab KI85002698), BSMI R38256 (PSU) & R51384 (LED).
+- **Last Verified & Audited**: 2027-01-02
