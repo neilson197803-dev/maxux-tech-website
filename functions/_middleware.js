@@ -1,4 +1,4 @@
-const LANG_LIST = ["zh-Hant", "zh-CN", "en", "ja", "de", "fr", "es", "it", "ru", "ko", "vi", "th", "id", "ms", "tl"];
+const LANG_LIST = ["zh-Hant", "zh-CN", "zh-HK", "en", "ja", "de", "fr", "es", "it", "pt", "ru", "ko", "vi", "th", "id", "ms", "tl", "ar"];
 
 const LANG_META = {
   "zh-Hant": {
@@ -219,6 +219,39 @@ const LANG_META = {
     aiDesc: "Custom 850W–2000W+ ATX 3.1 / PCIe 5.1 AI Workstation PSUs na may Dual 12V-2x6 (600W H++), 80 PLUS Ruby/Titanium efficiency at Chroma ATE testing.",
     pcTitle: "Global PC Power Supply OEM/ODM Factory | 80 PLUS Ruby/Titanium/Platinum/Gold/Bronze | MAXUX",
     pcDesc: "Custom 450W–1616W+ ATX 3.1 PC Power Supplies na may 16AWG embossed cables at UL/CE/FCC/CB/BSMI/PSE certifications."
+  },
+  "zh-HK": {
+    htmlLang: "zh-HK",
+    ogLocale: "zh_HK",
+    title: "美克斯國際 MAXUX | 全球火牛 OEM/ODM 代工及 AI 工作站電源世界級工廠",
+    desc: "美克斯國際企業有限公司（Maxux Technology，創立於 1987 年）專注全球電源供應器 OEM/ODM 代工及 AI 工作站高瓦數 ATX 3.1 / PCIe 5.1 火牛（450W–2000W+ 雙 12V-2x6、80 PLUS Ruby/鈦金）、工業交換式電源、AC-DC 火牛及智慧電池充電器（UL/CE/FCC/BSMI/CB/PSE）。",
+    kw: "火牛代工廠, 電源供應器 OEM ODM, AI 工作站火牛廠, 美克斯國際, MAXUX, ATX 3.1 火牛代工, 12V-2x6 雙顯卡火牛, 80 PLUS Ruby 鈦金火牛, 16AWG 壓紋線代工, 工業交換式電源 OEM",
+    aiTitle: "AI 工作站與多顯卡 ATX 3.1 / 雙 12V-2x6 火牛 OEM/ODM 工廠 (850W–2000W+) | MAXUX",
+    aiDesc: "美克斯國際 MAXUX 專為 AI 訓練工作站、雙 RTX 5090 伺服器打造 850W–1616W+/2000W+ ATX 3.1 雙 12V-2x6 (H++ 600W) 80 PLUS Ruby/鈦金 OEM/ODM 火牛，100% Chroma ATE 全檢。",
+    pcTitle: "全球電腦火牛 PC PSU OEM/ODM 製造工廠 | 80 PLUS Ruby/鈦金/白金/金牌/銅牌 | MAXUX",
+    pcDesc: "MAXUX 提供 450W–1616W+ 80 PLUS Ruby/鈦金/白金/金牌 ATX 3.1 電腦火牛 OEM/ODM 代工，標配 16AWG 壓紋模組線與日系電容。"
+  },
+  "pt": {
+    htmlLang: "pt",
+    ogLocale: "pt_BR",
+    title: "MAXUX | Fábrica Global OEM/ODM de Fontes ATX 3.1 e PSU para Estações de Trabalho IA",
+    desc: "Maxux Technology (Taiwan, fundada em 1987): fabricante B2B OEM/ODM de fontes industriais, fontes ATX 3.1 para Workstation IA (Dual 12V-2x6, 850W–2000W+, 80 PLUS Ruby/Titanium), adaptadores AC-DC GaN e carregadores inteligentes com certificação UL/CE/FCC/CB.",
+    kw: "fábrica de fontes OEM ODM, fonte workstation IA ATX 3.1, fabricante PSU Dual RTX 5090, fonte industrial switching OEM, cabos gofrados 16AWG, MAXUX Technology Taiwan",
+    aiTitle: "Fábrica OEM/ODM de Fontes para Workstation IA & Multi-GPU ATX 3.1 / Dual 12V-2x6 (850W–2000W+) | MAXUX",
+    aiDesc: "Fabricação OEM/ODM de fontes para servidores e estações IA 850W–2000W+ ATX 3.1 Dual 12V-2x6 (600W H++), eficiência 80 PLUS Ruby/Titanium, controle digital TI ARM e testes 100% Chroma ATE.",
+    pcTitle: "Fábrica Global OEM/ODM de Fontes PC | 80 PLUS Ruby/Titanium/Platinum/Gold/Bronze | MAXUX",
+    pcDesc: "Fontes PC ATX 3.1 OEM/ODM 450W–1616W+ com cabos modulares gofrados 16AWG, capacitores japoneses 105°C e certificações UL/CE/FCC/CB/BSMI."
+  },
+  "ar": {
+    htmlLang: "ar",
+    ogLocale: "ar_SA",
+    title: "MAXUX | مصنع عالمي OEM/ODM لمزودات الطاقة ومزودات طاقة محطات عمل الذكاء الاصطناعي",
+    desc: "شركة ماكسوكس تكنولوجي (Maxux Technology، تايوان منذ 1987) مصنع متخصص في تصنيع مزودات الطاقة الصناعية OEM/ODM، ومزودات طاقة محطات عمل الذكاء الاصطناعي ATX 3.1 (Dual 12V-2x6 بقدرة 850W–2000W+)، ومحولات AC-DC وشواحن البطاريات الذكية بشهادات UL/CE/FCC/CB.",
+    kw: "مصنع مزود طاقة OEM ODM, مصنع باور سبلاي محطة عمل AI, مزود طاقة ATX 3.1 Dual RTX 5090, مزود طاقة صناعي SMPS, كابلات 16AWG, Maxux Technology تايوان",
+    aiTitle: "مصنع OEM/ODM لمزودات طاقة محطات عمل الذكاء الاصطناعي Multi-GPU ATX 3.1 / Dual 12V-2x6 | MAXUX",
+    aiDesc: "تصنيع OEM/ODM لمزودات طاقة محطات عمل الذكاء الاصطناعي 850W–2000W+ مع Dual 12V-2x6 (600W H++) وكفاءة 80 PLUS Ruby/Titanium واختبار Chroma ATE بنسبة 100%.",
+    pcTitle: "مصنع عالمي OEM/ODM لمزودات طاقة الكمبيوتر | 80 PLUS Ruby/Titanium/Platinum/Gold | MAXUX",
+    pcDesc: "تصنيع مزودات طاقة الكمبيوتر ATX 3.1 بقدرة 450W–1616W+ مع كابلات معيارية 16AWG ومكثفات يابانية 105°C وشهادات UL/CE/FCC/CB."
   }
 };
 
@@ -226,6 +259,7 @@ function normalizeLang(raw, defaultLang) {
   if (!raw) return defaultLang;
   const s = raw.trim().toLowerCase();
   if (s === "zh-cn" || s === "zh-hans") return "zh-CN";
+  if (s === "zh-hk" || s === "zh-yue" || s === "yue") return "zh-HK";
   if (s === "zh" || s === "zh-tw" || s === "zh-hant") return "zh-Hant";
   const two = s.slice(0, 2);
   return LANG_META[two] ? two : defaultLang;
