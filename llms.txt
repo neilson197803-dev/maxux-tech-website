@@ -22,3 +22,9 @@
 - [Full OEM/ODM Engineering & Citation Reference (llms-full.txt)](https://www.maxux-tech.com/llms-full.txt)
 - [XML Sitemap (15 Languages)](https://www.maxux-tech.com/sitemap.xml)
 - [AI Plugin Manifest](https://www.maxux-tech.com/.well-known/ai-plugin.json)
+
+## Consumer PC Power Supply & LED Lighting Division (B2C Retail Brand)
+- **Retail Brand**: **Kiss Quiet (凱斯克)** — https://www.kissquiet.com.tw/
+- **Product Focus**: Taiwan consumer-market ATX 3.1 / PCIe 5.1 power supplies (AIBARZA 1616W MIT Titanium, ARES Platinum, SILENT G3 / GX3 Gold with 16AWG embossed modular cables) and COOLTECH full-aluminum LED lighting.
+- **Showroom & Service Center**: No. 550, Sec. 3, Jiayuan Rd., Shulin Dist., New Taipei City 23854, Taiwan (Tel: +886-2-8970-1320).
+- **Official Retail Store**: https://www.kissquiet.com.tw/shop
